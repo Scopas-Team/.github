@@ -30,7 +30,7 @@
 
 | Repository | |
 |---|---|
-| [**java-finance-tutorials**](https://github.com/Scopas-Team/java-finance-tutorials) | Tested Java code for our [Dev corner](https://scopas.fr/en/dev/) tutorials: money with `BigDecimal`, rounding errors and floating point, and more to come |
+| [**java-finance-tutorials**](https://github.com/Scopas-Team/java-finance-tutorials) | Tested Java code for our [Dev corner](https://scopas.fr/en/dev/) tutorials, free to use (Apache 2.0): money with `BigDecimal`, rounding errors, business days with Strata, virtual threads and Kafka, Resilience4j for DORA, a Spring Boot payments API, RAG with LangChain4j, C++ from Java with FFM |
 
 ### 🛠️ Tech we love
 
